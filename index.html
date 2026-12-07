@@ -218,7 +218,7 @@
       .data-card-meta p { margin: 0; color: var(--ink-soft); font-size: 0.94rem; }
 
       /* ---------- pricing ---------- */
-      .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; align-items: stretch; }
+      .price-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; align-items: stretch; max-width: 760px; margin: 0 auto; }
       .price-card {
         background: var(--surface); border: 1px solid var(--line); border-radius: 12px;
         padding: 28px 24px; display: flex; flex-direction: column;
@@ -577,18 +577,6 @@
           <p>Simple, fixed prices for design work. Pick a package in the order form below — or ask for a custom quote.</p>
         </div>
         <div class="price-grid">
-          <div class="price-card">
-            <h3>Starter</h3>
-            <div class="price-amount">$5</div>
-            <div class="price-per">per design</div>
-            <ul>
-              <li>1 design — a social post or a flyer</li>
-              <li>Ready-to-post / print-ready file</li>
-              <li>1 revision round</li>
-              <li>Fast delivery</li>
-            </ul>
-            <button class="btn btn-ghost" type="button" data-package="Starter — $5">Choose Starter</button>
-          </div>
           <div class="price-card featured">
             <h3>Standard</h3>
             <div class="price-amount">$15</div>
