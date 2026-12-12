@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Christmas Menu — Digital QR Menu</title>
+<meta name="description" content="Christmas digital QR menu — festive drinks and desserts with whipped cream, gingerbread and holiday cheer.">
+<meta property="og:title" content="Christmas Menu">
+<meta property="og:description" content="Warm & joyful holiday treats — Christmas drinks and desserts.">
+<meta property="og:type" content="website">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:#fdf6e9;color:#3b2416}
+  .wrap{max-width:640px;margin:0 auto;padding:0 20px 48px}
+  header{text-align:center;padding:52px 20px 34px;color:#fff8ec;background:
+    radial-gradient(circle at 15% 20%,rgba(255,214,120,.55) 0 6px,transparent 7px),
+    radial-gradient(circle at 85% 15%,rgba(255,214,120,.5) 0 5px,transparent 6px),
+    radial-gradient(circle at 70% 75%,rgba(255,180,90,.45) 0 7px,transparent 8px),
+    radial-gradient(circle at 25% 85%,rgba(255,214,120,.4) 0 5px,transparent 6px),
+    linear-gradient(180deg,#14532d 0%,#1b6b3a 55%,#8e2a32 130%)}
+  header .tree{width:0;height:0;margin:0 auto 14px;border-left:26px solid transparent;border-right:26px solid transparent;border-bottom:44px solid #2e8b57;position:relative}
+  header .tree::after{content:"";position:absolute;left:-4px;top:44px;width:8px;height:12px;background:#7a4a2b}
+  header h1{font-size:42px;letter-spacing:1px;margin:6px 0 6px;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+  header p{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;opacity:.92}
+  .offer{display:inline-block;margin-top:18px;font-family:Helvetica,Arial,sans-serif;font-weight:800;font-size:14px;letter-spacing:1px;background:#b91c1c;color:#fff;border:2px solid #f5c542;border-radius:999px;padding:9px 20px;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+  .tag{text-align:center;font-style:italic;padding:24px 10px 6px;color:#7a4a2b;font-size:17px}
+  nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:16px 0 4px;font-family:Helvetica,Arial,sans-serif}
+  nav a{text-decoration:none;color:#14532d;border:1.5px solid #14532d;border-radius:999px;padding:7px 18px;font-size:14px;font-weight:700;background:#fff}
+  nav a.red{color:#b91c1c;border-color:#b91c1c}
+  section{margin-top:36px;background:#fffdf7;border:1.5px solid #ecd9ae;border-radius:20px;padding:26px 22px 14px;box-shadow:0 6px 20px rgba(122,74,43,.08)}
+  h2{text-align:center;font-size:26px;color:#b91c1c;letter-spacing:2px;text-transform:uppercase}
+  h2.green{color:#14532d}
+  .rule{width:72px;height:3px;background:linear-gradient(90deg,#b91c1c,#f5c542,#14532d);margin:10px auto 20px;border-radius:2px}
+  .item{display:flex;justify-content:space-between;gap:16px;padding:13px 2px;border-bottom:1px dashed #e3cfa3}
+  .item:last-child{border-bottom:none}
+  .item h3{font-size:18px;font-weight:700}
+  .item p{font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:#7a5c42;margin-top:3px;line-height:1.5}
+  .price{font-size:18px;font-weight:800;color:#b91c1c;white-space:nowrap}
+  .badge{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:10px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:#14532d;color:#fff;border-radius:4px;padding:2px 7px;margin-left:8px;vertical-align:2px}
+  .badge.gold{background:#c98a3d}
+  .hero{margin-top:28px;text-align:center;background:linear-gradient(180deg,#fff3d6,#ffe9ec);border:1.5px solid #f0d9a8;border-radius:20px;padding:26px 20px}
+  .hero .cup{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:2px;text-transform:uppercase;color:#b91c1c;font-weight:800}
+  .hero h3{font-size:24px;margin:8px 0 6px;color:#14532d}
+  .hero p{font-family:Helvetica,Arial,sans-serif;font-size:14px;color:#7a5c42;line-height:1.6}
+  footer{text-align:center;margin-top:40px;padding:28px 16px;background:#14532d;border-radius:16px;color:#fff8ec}
+  footer h3{font-size:21px;margin-bottom:8px}
+  footer p{font-family:Helvetica,Arial,sans-serif;font-size:14px;line-height:1.7;opacity:.95}
+  footer a{color:#f5c542;font-weight:800;text-decoration:none}
+  .scan{text-align:center;font-family:Helvetica,Arial,sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#a07a4f;margin-top:22px}
+</style>
+</head>
+<body>
+<header>
+  <div class="tree"></div>
+  <h1>Christmas Menu</h1>
+  <p>Warm &amp; Joyful Holiday Treats</p>
+  <div><span class="offer">50% OFF Christmas Designs</span></div>
+</header>
+<div class="wrap">
+  <p class="tag">Whipped cream piled high, gingerbread spice and everything festive — made fresh all December.</p>
+  <nav>
+    <a href="#drinks">Christmas Drinks</a>
+    <a class="red" href="#desserts">Christmas Desserts</a>
+  </nav>
+
+  <div class="hero">
+    <div class="cup">Signature of the Season</div>
+    <h3>Hot Chocolate, Christmas Style</h3>
+    <p>Rich hot chocolate under a tall swirl of whipped cream with cheerful Christmas sprinkles and a snowman biscuit on top.</p>
+  </div>
+
+  <section id="drinks">
+    <h2>Christmas Drinks</h2><div class="rule"></div>
+    <div class="item"><div><h3>Hot Chocolate<span class="badge gold">Signature</span></h3><p>Rich chocolate topped with high whipped cream, Christmas sprinkles and a snowman biscuit.</p></div><div class="price">$4.50</div></div>
+    <div class="item"><div><h3>Gingerbread Latte</h3><p>Spiced espresso with gingerbread syrup, steamed milk and a dusting of cinnamon.</p></div><div class="price">$5.00</div></div>
+    <div class="item"><div><h3>Peppermint Mocha<span class="badge">Popular</span></h3><p>Espresso, chocolate and peppermint, finished with whipped cream and crushed candy cane.</p></div><div class="price">$5.50</div></div>
+    <div class="item"><div><h3>Cinnamon Hot Chocolate</h3><p>Velvety hot chocolate warmed with cinnamon and a soft marshmallow top.</p></div><div class="price">$4.50</div></div>
+  </section>
+
+  <section id="desserts">
+    <h2 class="green">Christmas Desserts</h2><div class="rule"></div>
+    <div class="item"><div><h3>Christmas Cake<span class="badge gold">Festive</span></h3><p>Spiced fruit cake with icing, cranberries and a holly finish.</p></div><div class="price">$6.00</div></div>
+    <div class="item"><div><h3>Cinnamon Roll</h3><p>Soft warm roll with cinnamon glaze and holiday sprinkles.</p></div><div class="price">$4.00</div></div>
+    <div class="item"><div><h3>Gingerbread Cookies</h3><p>Fresh-baked gingerbread people with icing — perfect with hot chocolate.</p></div><div class="price">$3.50</div></div>
+  </section>
+
+  <p class="scan">Scan for Menu · Available All December</p>
+
+  <footer>
+    <h3>Like this Christmas menu?</h3>
+    <p>This is a demo digital QR menu.<br>
+    Get one for your café or restaurant — 50% off Christmas designs through December 31:<br>
+    <a href="https://ahmedtawfik333.github.io/Ahmed-tawfik-portfolio/">Ahmed Tawfik Design</a> ·
+    <a href="https://wa.me/201220555994">WhatsApp</a></p>
+  </footer>
+</div>
+</body>
+</html>
