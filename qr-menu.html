@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sunrise Café — Digital Menu</title>
+<meta name="description" content="Sunrise Café digital QR menu — coffee, breakfast and desserts.">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:#f2e8d5;color:#3b2416}
+  .wrap{max-width:640px;margin:0 auto;padding:0 20px 48px}
+  header{text-align:center;padding:48px 20px 28px;background:linear-gradient(180deg,#8e2a32,#6d1f26);color:#f7ecd9}
+  header .sun{font-size:40px;line-height:1}
+  header h1{font-size:38px;letter-spacing:1px;margin:10px 0 4px}
+  header p{font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;opacity:.85}
+  .tag{text-align:center;font-style:italic;padding:22px 10px 6px;color:#7a4a2b}
+  nav{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;padding:16px 0 4px;font-family:Helvetica,Arial,sans-serif}
+  nav a{text-decoration:none;color:#8e2a32;border:1.5px solid #8e2a32;border-radius:999px;padding:7px 18px;font-size:14px;font-weight:600}
+  section{margin-top:34px}
+  h2{text-align:center;font-size:26px;color:#8e2a32;letter-spacing:2px;text-transform:uppercase}
+  .rule{width:64px;height:3px;background:#c98a3d;margin:10px auto 22px;border-radius:2px}
+  .item{display:flex;justify-content:space-between;gap:16px;padding:13px 4px;border-bottom:1px dashed #d8c3a5}
+  .item:last-child{border-bottom:none}
+  .item h3{font-size:18px;font-weight:600}
+  .item p{font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:#7a5c42;margin-top:3px;line-height:1.45}
+  .price{font-size:18px;font-weight:700;color:#8e2a32;white-space:nowrap}
+  .badge{display:inline-block;font-family:Helvetica,Arial,sans-serif;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;background:#c98a3d;color:#fff;border-radius:4px;padding:2px 7px;margin-left:8px;vertical-align:2px}
+  footer{text-align:center;margin-top:44px;padding:26px 16px;background:#fff8ec;border:1.5px solid #e3d0ae;border-radius:16px}
+  footer h3{color:#8e2a32;font-size:20px;margin-bottom:6px}
+  footer p{font-family:Helvetica,Arial,sans-serif;font-size:14px;color:#7a5c42;line-height:1.6}
+  footer a{color:#8e2a32;font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="sun">☀</div>
+  <h1>Sunrise Café</h1>
+  <p>Digital Menu</p>
+</header>
+<div class="wrap">
+  <p class="tag">Fresh coffee, warm breakfasts and homemade desserts — made to order, all day.</p>
+  <nav>
+    <a href="#coffee">Coffee</a>
+    <a href="#breakfast">Breakfast</a>
+    <a href="#desserts">Desserts</a>
+  </nav>
+
+  <section id="coffee">
+    <h2>Coffee</h2><div class="rule"></div>
+    <div class="item"><div><h3>Espresso</h3><p>Rich, full-bodied double shot of our house blend.</p></div><div class="price">$3.00</div></div>
+    <div class="item"><div><h3>Cappuccino<span class="badge">Popular</span></h3><p>Espresso with steamed milk and a thick layer of foam, dusted with cocoa.</p></div><div class="price">$4.50</div></div>
+    <div class="item"><div><h3>Café Latte</h3><p>Smooth espresso with plenty of steamed milk, lightly topped with foam.</p></div><div class="price">$4.75</div></div>
+    <div class="item"><div><h3>Spanish Latte</h3><p>Espresso with condensed milk — sweet, creamy and comforting.</p></div><div class="price">$5.25</div></div>
+    <div class="item"><div><h3>Iced Caramel Latte</h3><p>Chilled espresso, milk and caramel over ice.</p></div><div class="price">$5.50</div></div>
+    <div class="item"><div><h3>Turkish Coffee</h3><p>Traditionally brewed, served with a piece of Turkish delight.</p></div><div class="price">$3.50</div></div>
+  </section>
+
+  <section id="breakfast">
+    <h2>Breakfast</h2><div class="rule"></div>
+    <div class="item"><div><h3>Sunrise Breakfast Plate<span class="badge">Signature</span></h3><p>Eggs any style, grilled halloumi, foul, fresh bread and seasonal vegetables.</p></div><div class="price">$9.50</div></div>
+    <div class="item"><div><h3>Avocado Toast</h3><p>Sourdough, smashed avocado, poached egg and chili flakes.</p></div><div class="price">$8.00</div></div>
+    <div class="item"><div><h3>Cheese Omelette</h3><p>Three eggs, melted cheese and herbs, served with toast.</p></div><div class="price">$6.50</div></div>
+    <div class="item"><div><h3>Buttermilk Pancakes</h3><p>Fluffy pancakes with honey, butter and fresh berries.</p></div><div class="price">$7.50</div></div>
+    <div class="item"><div><h3>Granola &amp; Yogurt Bowl</h3><p>Greek yogurt, crunchy granola, honey and seasonal fruit.</p></div><div class="price">$6.00</div></div>
+  </section>
+
+  <section id="desserts">
+    <h2>Desserts</h2><div class="rule"></div>
+    <div class="item"><div><h3>Basque Cheesecake<span class="badge">Popular</span></h3><p>Caramelized top, creamy center — baked fresh daily.</p></div><div class="price">$6.50</div></div>
+    <div class="item"><div><h3>Chocolate Fondant</h3><p>Warm molten-center chocolate cake with vanilla ice cream.</p></div><div class="price">$7.00</div></div>
+    <div class="item"><div><h3>Tiramisu</h3><p>Espresso-soaked ladyfingers layered with mascarpone cream.</p></div><div class="price">$6.00</div></div>
+    <div class="item"><div><h3>Croissant</h3><p>Butter, almond or chocolate — baked every morning.</p></div><div class="price">$3.75</div></div>
+  </section>
+
+  <footer>
+    <h3>Like this menu?</h3>
+    <p>This is a demo digital QR menu.<br>
+    Get one for your café or restaurant:<br>
+    <a href="https://ahmedtawfik333.github.io/Ahmed-tawfik-portfolio/">Ahmed Tawfik Design</a> ·
+    <a href="https://wa.me/201220555994">WhatsApp</a></p>
+  </footer>
+</div>
+</body>
+</html>
